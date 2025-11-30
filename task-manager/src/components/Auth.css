@@ -1,0 +1,71 @@
+/* Auth.css */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.auth-container {
+  background: #fff;
+  padding: 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0px 15px 25px rgba(0,0,0,0.2);
+  width: 350px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.auth-container:hover {
+  transform: translateY(-5px);
+}
+
+.auth-container h2 {
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.auth-container input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.auth-container input:focus {
+  border-color: #764ba2;
+  box-shadow: 0 0 5px rgba(118, 75, 162, 0.5);
+}
+
+.auth-container button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #764ba2;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-container button:hover {
+  background: #667eea;
+}
+
+.auth-container p {
+  margin-top: 20px;
+  color: #555;
+  font-size: 14px;
+}
+
+.auth-container p:hover {
+  color: #764ba2;
+}
